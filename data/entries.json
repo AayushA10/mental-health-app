@@ -1,0 +1,60 @@
+[
+  {
+    "text": "I'm feeling really overwhelmed and hopeless today.\n",
+    "sentiment": "neutral",
+    "timestamp": "2025-08-04T17:40:05.561995"
+  },
+  {
+    "text": "I had a great day today! Finished all my tasks and went for a long walk.\nI feel really proud of my progress and thankful for my support system.\nI'm feeling calm, confident, and ready to take on tomorrow.\n",
+    "sentiment": "positive",
+    "timestamp": "2025-08-04T18:33:49.947450"
+  },
+  {
+    "text": "It was just an okay day. Nothing special happened.\nI feel tired, but not necessarily sad or happy.\nI\u2019m not sure how I feel right now.\n",
+    "sentiment": "neutral",
+    "timestamp": "2025-08-04T18:35:17.848508"
+  },
+  {
+    "text": "I feel completely alone. It\u2019s like nobody even notices how much I\u2019m struggling.\n",
+    "sentiment": "neutral",
+    "timestamp": "2025-08-04T18:37:28.952596"
+  },
+  {
+    "text": "I hate how I always mess things up. Maybe I\u2019m just not good enough for anything.\n",
+    "sentiment": "negative",
+    "timestamp": "2025-08-04T18:37:45.427870"
+  },
+  {
+    "text": "feeling sexy today",
+    "sentiment": "positive",
+    "timestamp": "2025-08-04T18:54:45.979297"
+  },
+  {
+    "text": "hot n sexy today",
+    "sentiment": "positive",
+    "tags": [
+      "Happy"
+    ],
+    "timestamp": "2025-08-04T19:06:24.478305"
+  },
+  {
+    "text": "sad",
+    "sentiment": "negative",
+    "tags": [],
+    "timestamp": "2025-08-04T19:07:59.714758"
+  },
+  {
+    "text": "[Mood Quiz]",
+    "sentiment": "quiz",
+    "tags": [],
+    "quiz_score": -1,
+    "timestamp": "2025-08-04T19:15:07.754483"
+  },
+  {
+    "text": "[Mood Quiz]",
+    "sentiment": "quiz",
+    "tags": [],
+    "quiz_score": 5,
+    "timestamp": "2025-08-04T19:15:31.093490"
+  }
+]
