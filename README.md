@@ -32,11 +32,6 @@ A full-stack journaling platform that helps users track mood, record voice-based
 - 🔐 **Secure Login System**
   - Password-protected access using hashed `.env` credentials.
 
----
-
-## 📸 Screenshots
-
-> Add your screenshots here after deployment
 
 ---
 
